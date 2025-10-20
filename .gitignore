@@ -1,0 +1,35 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+ENV/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Dependencies / build artifacts
+build/
+dist/
+*.egg-info/
+
+# Bytecode or test caches
+.pytest_cache/
+.coverage
+.cache/
+
+# Miscellaneous
+*.bak
